@@ -1,0 +1,23 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+frontend/coverage/
+
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+
+# Runtime data
+data/
+backups/
+*.user
+*.suo
+.DS_Store
